@@ -1,0 +1,584 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\usertypemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\usertypemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|c:\\users\\ahena\\desktop\\testhms\\testhms\\testhms\\testhms\\usertypemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\usertypemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\registerpatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\registerpatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\registerpatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\registerpatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\registerpatient.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\registerpatient.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\dbaccesshelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\dbaccesshelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\doctorm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\doctorm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\doctorm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\doctorm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\doctorapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\doctorapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\appointment_recipsonist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\appointment_recipsonist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\appointment_recipsonist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\appointment_recipsonist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\doctorh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\doctorh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\doctorh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\doctorh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\doctorh.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\doctorh.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\doctorapp.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\doctorapp.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\doctorapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\doctorapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\adminpanel.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\adminpanel.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\appointment_recipsonist.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\appointment_recipsonist.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\recipsonist_home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\recipsonist_home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\cadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\cadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\recipsonist_home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\recipsonist_home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\adminpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\adminpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\adminpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\adminpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\cachedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\cachedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\users.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\users.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\adnewtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\adnewtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testhms\\adnewtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEAAAA1-0065-4451-BA15-AC9428723BE4}|testHMS\\testHMS.csproj|solutionrelative:testhms\\adnewtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserTypeManager.cs",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\UserTypeManager.cs",
+              "RelativeDocumentMoniker": "testHMS\\UserTypeManager.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\UserTypeManager.cs",
+              "RelativeToolTip": "testHMS\\UserTypeManager.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAkwGwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T02:54:42.289Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Doctorapp.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Doctorapp.Designer.cs",
+              "RelativeDocumentMoniker": "testHMS\\Doctorapp.Designer.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Doctorapp.Designer.cs",
+              "RelativeToolTip": "testHMS\\Doctorapp.Designer.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAYwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T10:26:58.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DoctorM.cs",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\DoctorM.cs",
+              "RelativeDocumentMoniker": "testHMS\\DoctorM.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\DoctorM.cs",
+              "RelativeToolTip": "testHMS\\DoctorM.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAiwGQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T10:24:44.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DoctorM.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\DoctorM.cs",
+              "RelativeDocumentMoniker": "testHMS\\DoctorM.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\DoctorM.cs [Design]",
+              "RelativeToolTip": "testHMS\\DoctorM.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T10:24:43.658Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DoctorH.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\DoctorH.Designer.cs",
+              "RelativeDocumentMoniker": "testHMS\\DoctorH.Designer.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\DoctorH.Designer.cs",
+              "RelativeToolTip": "testHMS\\DoctorH.Designer.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAYwB4AAACLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T10:22:08.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DoctorH.cs",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\DoctorH.cs",
+              "RelativeDocumentMoniker": "testHMS\\DoctorH.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\DoctorH.cs",
+              "RelativeToolTip": "testHMS\\DoctorH.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAA/wDoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T10:22:04.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DoctorH.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\DoctorH.cs",
+              "RelativeDocumentMoniker": "testHMS\\DoctorH.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\DoctorH.cs [Design]",
+              "RelativeToolTip": "testHMS\\DoctorH.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T10:22:03.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Doctorapp.cs",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Doctorapp.cs",
+              "RelativeDocumentMoniker": "testHMS\\Doctorapp.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Doctorapp.cs",
+              "RelativeToolTip": "testHMS\\Doctorapp.cs",
+              "ViewState": "AgIAAKkAAAAAAAAAAIA/wLIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T10:19:32.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Doctorapp.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Doctorapp.cs",
+              "RelativeDocumentMoniker": "testHMS\\Doctorapp.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Doctorapp.cs [Design]",
+              "RelativeToolTip": "testHMS\\Doctorapp.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T10:19:31.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DBAccessHelper.cs",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\DBAccessHelper.cs",
+              "RelativeDocumentMoniker": "testHMS\\DBAccessHelper.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\DBAccessHelper.cs",
+              "RelativeToolTip": "testHMS\\DBAccessHelper.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwDYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T10:01:08.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "adminPanel.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\adminPanel.Designer.cs",
+              "RelativeDocumentMoniker": "testHMS\\adminPanel.Designer.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\adminPanel.Designer.cs",
+              "RelativeToolTip": "testHMS\\adminPanel.Designer.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAowJkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T07:53:08.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Form1.cs",
+              "RelativeDocumentMoniker": "testHMS\\Form1.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Form1.cs",
+              "RelativeToolTip": "testHMS\\Form1.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAUwGgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T07:31:45.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "adminPanel.cs",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\adminPanel.cs",
+              "RelativeDocumentMoniker": "testHMS\\adminPanel.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\adminPanel.cs",
+              "RelativeToolTip": "testHMS\\adminPanel.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAgwFYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T14:10:34.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Recipsonist_Home.cs",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Recipsonist_Home.cs",
+              "RelativeDocumentMoniker": "testHMS\\Recipsonist_Home.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Recipsonist_Home.cs",
+              "RelativeToolTip": "testHMS\\Recipsonist_Home.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAADwvysAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T03:48:15.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RegisterPatient.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\RegisterPatient.cs",
+              "RelativeDocumentMoniker": "testHMS\\RegisterPatient.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\RegisterPatient.cs [Design]",
+              "RelativeToolTip": "testHMS\\RegisterPatient.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T03:55:46.239Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegisterPatient.cs",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\RegisterPatient.cs",
+              "RelativeDocumentMoniker": "testHMS\\RegisterPatient.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\RegisterPatient.cs",
+              "RelativeToolTip": "testHMS\\RegisterPatient.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAqwLAAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T03:55:48.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Appointment_Recipsonist.cs",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Appointment_Recipsonist.cs",
+              "RelativeDocumentMoniker": "testHMS\\Appointment_Recipsonist.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Appointment_Recipsonist.cs",
+              "RelativeToolTip": "testHMS\\Appointment_Recipsonist.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAgwBEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T03:51:11.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "databaseConnection.cs",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\databaseConnection.cs",
+              "RelativeDocumentMoniker": "testHMS\\databaseConnection.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\databaseConnection.cs",
+              "RelativeToolTip": "testHMS\\databaseConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T13:10:10.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Users.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Users.cs",
+              "RelativeDocumentMoniker": "testHMS\\Users.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Users.cs [Design]",
+              "RelativeToolTip": "testHMS\\Users.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T15:38:38.907Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Program.cs",
+              "RelativeDocumentMoniker": "testHMS\\Program.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Program.cs",
+              "RelativeToolTip": "testHMS\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAWwBIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T15:21:05.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Appointment_Recipsonist.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Appointment_Recipsonist.Designer.cs",
+              "RelativeDocumentMoniker": "testHMS\\Appointment_Recipsonist.Designer.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Appointment_Recipsonist.Designer.cs",
+              "RelativeToolTip": "testHMS\\Appointment_Recipsonist.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T03:51:14.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "caData.cs",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\caData.cs",
+              "RelativeDocumentMoniker": "testHMS\\caData.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\caData.cs",
+              "RelativeToolTip": "testHMS\\caData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T05:17:09.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Recipsonist_Home.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Recipsonist_Home.cs",
+              "RelativeDocumentMoniker": "testHMS\\Recipsonist_Home.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Recipsonist_Home.cs [Design]",
+              "RelativeToolTip": "testHMS\\Recipsonist_Home.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T03:48:14.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserTypeManager.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\UserTypeManager.cs",
+              "RelativeDocumentMoniker": "testHMS\\UserTypeManager.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\UserTypeManager.cs [Design]",
+              "RelativeToolTip": "testHMS\\UserTypeManager.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T02:54:17.414Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "adminPanel.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\adminPanel.cs",
+              "RelativeDocumentMoniker": "testHMS\\adminPanel.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\adminPanel.cs [Design]",
+              "RelativeToolTip": "testHMS\\adminPanel.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T13:10:38.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Appointment_Recipsonist.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Appointment_Recipsonist.cs",
+              "RelativeDocumentMoniker": "testHMS\\Appointment_Recipsonist.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Appointment_Recipsonist.cs [Design]",
+              "RelativeToolTip": "testHMS\\Appointment_Recipsonist.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T03:51:09.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Form1.cs",
+              "RelativeDocumentMoniker": "testHMS\\Form1.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Form1.cs [Design]",
+              "RelativeToolTip": "testHMS\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T03:08:29.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegisterPatient.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\RegisterPatient.Designer.cs",
+              "RelativeDocumentMoniker": "testHMS\\RegisterPatient.Designer.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\RegisterPatient.Designer.cs",
+              "RelativeToolTip": "testHMS\\RegisterPatient.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T03:56:13.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CacheData.cs",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\CacheData.cs",
+              "RelativeDocumentMoniker": "testHMS\\CacheData.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\CacheData.cs",
+              "RelativeToolTip": "testHMS\\CacheData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T04:28:42.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Payment.cs",
+              "RelativeDocumentMoniker": "testHMS\\Payment.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Payment.cs",
+              "RelativeToolTip": "testHMS\\Payment.cs",
+              "ViewState": "AgIAAPMAAAAAAAAAAAAowAABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T03:46:13.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Payment.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Payment.cs",
+              "RelativeDocumentMoniker": "testHMS\\Payment.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Payment.cs [Design]",
+              "RelativeToolTip": "testHMS\\Payment.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T03:46:11.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Users.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Users.Designer.cs",
+              "RelativeDocumentMoniker": "testHMS\\Users.Designer.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Users.Designer.cs",
+              "RelativeToolTip": "testHMS\\Users.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T16:04:02.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Users.cs",
+              "RelativeDocumentMoniker": "testHMS\\Users.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\Users.cs",
+              "RelativeToolTip": "testHMS\\Users.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAnwK4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T15:40:10.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AdnewTest.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\AdnewTest.cs",
+              "RelativeDocumentMoniker": "testHMS\\AdnewTest.cs",
+              "ToolTip": "C:\\Users\\Ahnaf Tahmid\\Desktop\\testHMS\\testHMS\\testHMS\\AdnewTest.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Ahnaf Tahmid\\Desktop\\testHMS\\testHMS\\testHMS\\AdnewTest.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T13:29:53.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AdnewTest.cs",
+              "DocumentMoniker": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\AdnewTest.cs",
+              "RelativeDocumentMoniker": "testHMS\\AdnewTest.cs",
+              "ToolTip": "C:\\Users\\ahena\\Desktop\\testHMS\\testHMS\\testHMS\\testHMS\\AdnewTest.cs",
+              "RelativeToolTip": "testHMS\\AdnewTest.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAjwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T13:40:36.253Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

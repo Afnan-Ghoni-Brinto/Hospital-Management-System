@@ -1,0 +1,50 @@
+C:\Users\ahena\source\repos\testHMS\testHMS\bin\Debug\testHMS.exe.config
+C:\Users\ahena\source\repos\testHMS\testHMS\bin\Debug\testHMS.exe
+C:\Users\ahena\source\repos\testHMS\testHMS\bin\Debug\testHMS.pdb
+C:\Users\ahena\source\repos\testHMS\testHMS\obj\Debug\testHMS.csproj.AssemblyReference.cache
+C:\Users\ahena\source\repos\testHMS\testHMS\obj\Debug\testHMS.Form1.resources
+C:\Users\ahena\source\repos\testHMS\testHMS\obj\Debug\testHMS.Properties.Resources.resources
+C:\Users\ahena\source\repos\testHMS\testHMS\obj\Debug\testHMS.csproj.GenerateResource.cache
+C:\Users\ahena\source\repos\testHMS\testHMS\obj\Debug\testHMS.csproj.CoreCompileInputs.cache
+C:\Users\ahena\source\repos\testHMS\testHMS\obj\Debug\testHMS.exe
+C:\Users\ahena\source\repos\testHMS\testHMS\obj\Debug\testHMS.pdb
+C:\Users\ahena\source\repos\testHMS\testHMS\obj\Debug\testHMS.adminPanel.resources
+C:\Users\Ahnaf Tahmid\Desktop\testHMS\testHMS\testHMS\bin\Debug\testHMS.exe.config
+C:\Users\Ahnaf Tahmid\Desktop\testHMS\testHMS\testHMS\bin\Debug\testHMS.exe
+C:\Users\Ahnaf Tahmid\Desktop\testHMS\testHMS\testHMS\bin\Debug\testHMS.pdb
+C:\Users\Ahnaf Tahmid\Desktop\testHMS\testHMS\testHMS\obj\Debug\testHMS.csproj.AssemblyReference.cache
+C:\Users\Ahnaf Tahmid\Desktop\testHMS\testHMS\testHMS\obj\Debug\testHMS.adminPanel.resources
+C:\Users\Ahnaf Tahmid\Desktop\testHMS\testHMS\testHMS\obj\Debug\testHMS.Form1.resources
+C:\Users\Ahnaf Tahmid\Desktop\testHMS\testHMS\testHMS\obj\Debug\testHMS.Properties.Resources.resources
+C:\Users\Ahnaf Tahmid\Desktop\testHMS\testHMS\testHMS\obj\Debug\testHMS.csproj.GenerateResource.cache
+C:\Users\Ahnaf Tahmid\Desktop\testHMS\testHMS\testHMS\obj\Debug\testHMS.csproj.CoreCompileInputs.cache
+C:\Users\Ahnaf Tahmid\Desktop\testHMS\testHMS\testHMS\obj\Debug\testHMS.exe
+C:\Users\Ahnaf Tahmid\Desktop\testHMS\testHMS\testHMS\obj\Debug\testHMS.pdb
+C:\Users\Ahnaf Tahmid\Desktop\testHMS\testHMS\testHMS\obj\Debug\testHMS.Users.resources
+C:\Users\Ahnaf Tahmid\Desktop\testHMS\testHMS\testHMS\obj\Debug\testHMS.UserTypeManager.resources
+C:\Users\Ahnaf Tahmid\Desktop\testHMS\testHMS\testHMS\obj\Debug\testHMS.Appointment.resources
+C:\Users\Ahnaf Tahmid\Desktop\testHMS\testHMS\testHMS\obj\Debug\testHMS.Appointment_Recipsonist.resources
+C:\Users\Ahnaf Tahmid\Desktop\testHMS\testHMS\testHMS\obj\Debug\testHMS.Medicine.resources
+C:\Users\Ahnaf Tahmid\Desktop\testHMS\testHMS\testHMS\obj\Debug\testHMS.Payment.resources
+C:\Users\Ahnaf Tahmid\Desktop\testHMS\testHMS\testHMS\obj\Debug\testHMS.Recipsonist_Home.resources
+C:\Users\Ahnaf Tahmid\Desktop\testHMS\testHMS\testHMS\obj\Debug\testHMS.RegisterPatient.resources
+C:\Users\ahena\Desktop\testHMS\testHMS\testHMS\testHMS\bin\Debug\testHMS.exe.config
+C:\Users\ahena\Desktop\testHMS\testHMS\testHMS\testHMS\bin\Debug\testHMS.exe
+C:\Users\ahena\Desktop\testHMS\testHMS\testHMS\testHMS\bin\Debug\testHMS.pdb
+C:\Users\ahena\Desktop\testHMS\testHMS\testHMS\testHMS\obj\Debug\testHMS.csproj.AssemblyReference.cache
+C:\Users\ahena\Desktop\testHMS\testHMS\testHMS\testHMS\obj\Debug\testHMS.adminPanel.resources
+C:\Users\ahena\Desktop\testHMS\testHMS\testHMS\testHMS\obj\Debug\testHMS.Appointment_Recipsonist.resources
+C:\Users\ahena\Desktop\testHMS\testHMS\testHMS\testHMS\obj\Debug\testHMS.Form1.resources
+C:\Users\ahena\Desktop\testHMS\testHMS\testHMS\testHMS\obj\Debug\testHMS.Payment.resources
+C:\Users\ahena\Desktop\testHMS\testHMS\testHMS\testHMS\obj\Debug\testHMS.Properties.Resources.resources
+C:\Users\ahena\Desktop\testHMS\testHMS\testHMS\testHMS\obj\Debug\testHMS.Recipsonist_Home.resources
+C:\Users\ahena\Desktop\testHMS\testHMS\testHMS\testHMS\obj\Debug\testHMS.RegisterPatient.resources
+C:\Users\ahena\Desktop\testHMS\testHMS\testHMS\testHMS\obj\Debug\testHMS.Users.resources
+C:\Users\ahena\Desktop\testHMS\testHMS\testHMS\testHMS\obj\Debug\testHMS.UserTypeManager.resources
+C:\Users\ahena\Desktop\testHMS\testHMS\testHMS\testHMS\obj\Debug\testHMS.csproj.GenerateResource.cache
+C:\Users\ahena\Desktop\testHMS\testHMS\testHMS\testHMS\obj\Debug\testHMS.csproj.CoreCompileInputs.cache
+C:\Users\ahena\Desktop\testHMS\testHMS\testHMS\testHMS\obj\Debug\testHMS.exe
+C:\Users\ahena\Desktop\testHMS\testHMS\testHMS\testHMS\obj\Debug\testHMS.pdb
+C:\Users\ahena\Desktop\testHMS\testHMS\testHMS\testHMS\obj\Debug\testHMS.Doctorapp.resources
+C:\Users\ahena\Desktop\testHMS\testHMS\testHMS\testHMS\obj\Debug\testHMS.DoctorH.resources
+C:\Users\ahena\Desktop\testHMS\testHMS\testHMS\testHMS\obj\Debug\testHMS.DoctorM.resources
